@@ -139,6 +139,10 @@ export default function BlogPost() {
                 <strong className="text-white">Step 4: Factor in the capacity unlock.</strong> The biggest ROI driver is often not cost savings but capacity. If your sales team is maxed out on follow-up calls and does not have time to work new leads, AI calling unlocks revenue that was not accessible before. This is harder to quantify but often the largest ROI component.
               </p>
 
+              <p>
+                To separate hours released from cash savings, <a href="https://www.cyndra.ai/tools/ai-employee-cost-calculator" className="text-white underline underline-offset-4">run your assumptions through the automation ROI calculator</a>. Use your actual staffing and operating costs.
+              </p>
+
               <h2 className="text-3xl font-bold text-white mt-12 mb-6">Where AI Calling ROI Is Strongest</h2>
 
               <p>

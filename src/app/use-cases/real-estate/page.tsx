@@ -43,7 +43,7 @@ export default function RealEstateUseCase() {
     {
       icon: <IconClock className="w-5 h-5" />,
       title: "CRM Sync and Lead Scoring",
-      desc: "Call results, transcripts, and lead scores flow back to your CRM automatically. Warm and hot lead alerts go straight to your inbox. Nothing falls through the cracks.",
+      desc: <>Call results, transcripts, and lead scores flow back to your CRM automatically. Warm and hot lead alerts go straight to your inbox. Nothing falls through the cracks. Once a lead lands in the CRM, someone still needs to own the next step. These <a href="https://www.cyndra.ai/blog/crm-workflow-automation-examples" className="text-white underline underline-offset-4">CRM workflow examples</a> show how to assign the lead and create a first-response task.</>,
     },
   ];
 

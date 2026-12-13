@@ -92,6 +92,10 @@ export default function BlogPost() {
               </p>
 
               <p>
+                Before launch, decide when a human takes over and how you’ll review calls. Jess Mason’s <a href="https://www.cyndra.ai/blog/ai-sales-calls" className="text-white underline underline-offset-4">AI sales calls implementation guide</a> walks through both.
+              </p>
+
+              <p>
                 <strong className="text-white">Step 1: Map your current process.</strong> Before adding AI, document your existing outbound workflow. Where do leads come from? What happens between lead creation and first contact? What qualifying questions do your SDRs ask? What determines whether a lead gets an appointment? Write this down because the AI agent needs the same information.
               </p>
 
