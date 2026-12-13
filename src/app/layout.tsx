@@ -51,6 +51,7 @@ export const metadata: Metadata = {
     "vapi alternative",
   ],
   openGraph: {
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "AI Cold Calling Software | AI SDR for Real Estate | Duvox",
     description:
       "AI cold calling software that sounds human. Full-duplex voice AI for real estate teams. Your AI SDR calls leads, qualifies them, and books appointments. No robotic pauses. No missed opportunities.",
@@ -60,7 +61,8 @@ export const metadata: Metadata = {
     locale: "en_US",
   },
   twitter: {
-    card: "summary_large_image",
+    images: ["/logo-transparent.png"],
+    card: "summary",
     title: "AI Cold Calling Software | AI SDR for Real Estate | Duvox",
     description:
       "AI cold calling software that sounds human. Full-duplex voice AI for real estate teams. Your AI SDR calls leads, qualifies them, and books appointments. No robotic pauses. No missed opportunities.",
@@ -86,34 +88,11 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "Duvox",
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web",
-    description:
-      "AI cold calling software that sounds human. Full-duplex voice AI for real estate teams. Your AI SDR calls leads, qualifies them, and books appointments. No robotic pauses. No missed opportunities.",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-      availability: "https://schema.org/PreOrder",
-    },
-    featureList: [
-      "Full-duplex voice AI",
-      "AI cold calling",
-      "Lead qualification",
-      "Appointment booking",
-      "CRM integration",
-      "Campaign management",
-    ],
-  };
-
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Duvox",
+    logo: "https://aicoldcallingsoftware.com/logo-transparent.png",
     url: "https://aicoldcallingsoftware.com",
     description: "AI cold calling software with full-duplex voice AI for real estate teams. Calls leads, qualifies them, and books appointments automatically.",
     founder: {
@@ -149,10 +128,6 @@ gtag('config', 'G-7V27H27DXN');`,
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}

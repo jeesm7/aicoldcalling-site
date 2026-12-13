@@ -1,3 +1,4 @@
+import { ArticleSchema } from "@/components/ArticleSchema";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -8,6 +9,9 @@ export const metadata: Metadata = {
     canonical: "https://aicoldcallingsoftware.com/blog/ai-cold-calling-real-estate-2026",
   },
   openGraph: {
+    type: "article",
+    url: "https://aicoldcallingsoftware.com/blog/ai-cold-calling-real-estate-2026",
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "AI Cold Calling for Real Estate in 2026: The Complete Guide",
     description:
       "Everything real estate agents need to know about AI cold calling. ROI, features, how it works, and what to look for.",
@@ -15,5 +19,10 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <ArticleSchema metadata={metadata} published="2026-02-09" />
+      {children}
+    </>
+  );
 }

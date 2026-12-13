@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     canonical: "https://aicoldcallingsoftware.com/blog",
   },
   openGraph: {
+    url: "https://aicoldcallingsoftware.com/blog",
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "Duvox Blog | AI Cold Calling and Voice AI",
     description:
       "Guides on AI cold calling, full-duplex voice AI, and scaling outbound for real estate.",

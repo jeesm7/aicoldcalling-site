@@ -9,6 +9,8 @@ export const metadata: Metadata = {
     canonical: "https://aicoldcallingsoftware.com/vs/retell-ai",
   },
   openGraph: {
+    url: "https://aicoldcallingsoftware.com/vs/retell-ai",
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "Duvox vs Retell AI: Full Duplex AI Cold Calling Comparison",
     description:
       "Compare Duvox and Retell AI. Full-duplex vs half-duplex voice AI for real estate cold calling.",

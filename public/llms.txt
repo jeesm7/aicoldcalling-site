@@ -7,7 +7,7 @@ Duvox uses full-duplex voice AI technology for natural, human-like phone convers
 ## Main Pages
 
 - / : Homepage - AI cold calling software overview
-- /guide : Complete guide to AI cold calling
+- [OpenClaw Book](https://openclawconsultant.com/openclaw-book/) : The ten-chapter AI agent guide also available at /guide
 - /blog : Educational articles on AI SDR and voice AI
 - /use-cases/real-estate : Real estate-specific AI cold calling solution
 

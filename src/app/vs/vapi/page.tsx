@@ -9,6 +9,8 @@ export const metadata: Metadata = {
     canonical: "https://aicoldcallingsoftware.com/vs/vapi",
   },
   openGraph: {
+    url: "https://aicoldcallingsoftware.com/vs/vapi",
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "Duvox vs Vapi: Full Duplex Voice AI Comparison",
     description:
       "Duvox vs Vapi. Full-duplex voice AI with lower latency and real estate cold calling tools.",

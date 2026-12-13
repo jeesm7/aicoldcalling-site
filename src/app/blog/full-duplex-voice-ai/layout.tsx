@@ -1,3 +1,4 @@
+import { ArticleSchema } from "@/components/ArticleSchema";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -8,6 +9,9 @@ export const metadata: Metadata = {
     canonical: "https://aicoldcallingsoftware.com/blog/full-duplex-voice-ai",
   },
   openGraph: {
+    type: "article",
+    url: "https://aicoldcallingsoftware.com/blog/full-duplex-voice-ai",
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "Full Duplex Voice AI: Why It Matters for Cold Calling",
     description:
       "Why every AI calling competitor uses half-duplex and why full-duplex voice AI delivers better conversion rates.",
@@ -15,5 +19,10 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <ArticleSchema metadata={metadata} published="2026-02-09" />
+      {children}
+    </>
+  );
 }

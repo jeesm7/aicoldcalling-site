@@ -116,6 +116,24 @@ function StatCard({ value, label, delay }: { value: string; label: string; delay
 }
 
 // ─── Main Page ─────────────────────────────────────────────────────────
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Duvox",
+  applicationCategory: "BusinessApplication",
+  operatingSystem: "Web",
+  description:
+    "AI cold calling software that sounds human. Full-duplex voice AI for real estate teams. Your AI SDR calls leads, qualifies them, and books appointments. No robotic pauses. No missed opportunities.",
+  featureList: [
+    "Full-duplex voice AI",
+    "AI cold calling",
+    "Lead qualification",
+    "Appointment booking",
+    "CRM integration",
+    "Campaign management",
+  ],
+};
+
 export default function Home() {
   const features = [
     {
@@ -169,6 +187,7 @@ export default function Home() {
   return (
     <PageReveal>
     <div className="min-h-[100dvh]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Navbar />
 
       {/* ─── Hero ───────────────────────────────────────── */}

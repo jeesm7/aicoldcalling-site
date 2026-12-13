@@ -9,6 +9,8 @@ export const metadata: Metadata = {
     canonical: "https://aicoldcallingsoftware.com/vs/bland-ai",
   },
   openGraph: {
+    url: "https://aicoldcallingsoftware.com/vs/bland-ai",
+    images: [{ url: "/logo-transparent.png", width: 800, height: 800, alt: "Duvox" }],
     title: "Duvox vs Bland AI: AI Outbound Calling Comparison",
     description:
       "Duvox vs Bland AI. Open architecture, full-duplex voice AI, and real estate cold calling focus.",
