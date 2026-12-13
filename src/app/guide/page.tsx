@@ -41,7 +41,7 @@ function CTAButton({ text }: { text: string }) {
   return (
     <div className="my-12 text-center">
       <a
-        href="https://cal.com/openclawconsulting/intro"
+        href="https://cal.com/jess-mason/openclaw-consultation"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-2 px-8 py-4 bg-[#42838E] text-white rounded-full text-base font-semibold font-[family-name:var(--font-display)] hover:bg-[#5a9da8] hover:shadow-[0_4px_16px_rgba(58,127,138,0.3)] transition-all duration-200"
