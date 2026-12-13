@@ -376,7 +376,7 @@ export default function OpenClawBookGuide() {
                 </p>
               </section>
 
-              <CTAButton text="Book a Free Consultation" />
+              <CTAButton text="Book an OpenClaw Consultation" />
 
               {/* ═══════════════════════════════════════════════════════════
                    CHAPTER 3: SKILLS SYSTEM
